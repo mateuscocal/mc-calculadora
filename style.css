@@ -1,0 +1,102 @@
+:root {
+  --primary-color: rgb(15, 112, 114);
+  --primary-color-darker: rgb(2, 53, 54);
+}
+* {
+  box-sizing: border-box;
+  outline: 0;
+}
+body {
+  margin: 0;
+  padding: 0;
+  background-color: black;
+  font-family: sans-serif;
+  font-size: 16px;
+  line-height: 1.5;
+  background-color: var(--primary-color);
+}
+h1 {
+  font-size: 2rem;
+  align-items: center;
+}
+.container {
+  max-width: 500px;
+  margin: 50px auto;
+  background: white;
+  padding: 25px;
+}
+.container h1 {
+  text-align: center;
+  font-size: 1.3em;
+}
+form input,
+form button {
+  display: block;
+  width: 100%;
+  margin-bottom: 10px;
+  background-color: #ffffff;
+  font-size: 18px;
+  font-weight: 700;
+  height: 50px;
+  cursor: pointer;
+}
+
+section.container {
+  background-color: #29ce64;
+  margin-top: 20px;
+}
+
+form input {
+  font-size: 24px;
+  height: 50px;
+  padding: 0 20px;
+}
+
+form input:focus {
+  outline: 1px solid var(--primary-color);
+}
+form button {
+  background-color: var(--primary-color);
+  border: none;
+  outline: none;
+  cursor: pointer;
+}
+form button:hover {
+  background-color: var(--primary-color-darker);
+}
+form button:active {
+  background-color: rgb(255, 0, 0);
+}
+#resultado {
+  display: flex;
+  width: 100%;
+  margin-bottom: 10px;
+  font-size: 18px;
+  font-weight: 700;
+  height: 50px;
+}
+.conteudo {
+  display: flex;
+}
+.container.conteudo {
+  display: flex;
+}
+.conteudo ul li {
+  margin-bottom: 2px;
+}
+
+.aviso {
+  background-color: #c3f1cc;
+  justify-content: center;
+  align-items: center;
+}
+.erro {
+  background-color: red;
+  justify-content: center;
+  align-items: center;
+}
+.erro1 {
+  background-color: red;
+  justify-content: center;
+  align-items: center;
+}
